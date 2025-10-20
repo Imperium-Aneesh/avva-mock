@@ -1,0 +1,2 @@
+export function Avatar({className="", children}:any){ return <div className={"avatar "+className}>{children}</div> }
+export function AvatarFallback({children}:any){ return <span className="text-xs">{children}</span> }

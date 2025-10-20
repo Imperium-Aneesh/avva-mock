@@ -1,0 +1,1 @@
+export function Progress({value=0, className=""}:any){ return <div className={"progress "+className}><span style={{width:`${value}%`}}/></div> }

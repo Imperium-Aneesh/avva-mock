@@ -1,0 +1,1 @@
+export function Badge({className="", ...props}:any){ return <span className={"badge "+className} {...props}/> }
