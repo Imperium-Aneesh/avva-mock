@@ -3,7 +3,7 @@ import * as React from "react"
 export function Dialog({open,onOpenChange,children}:any){ return open? children: null }
 export function DialogContent({children, className=""}:any){
   return <div>
-    <div className="dialog-backdrop" onClick={()=>{}}/>
+    <div className="dialog-backdrop"/>
     <div className={"dialog-panel "+className}>{children}</div>
   </div>
 }
